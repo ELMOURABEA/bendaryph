@@ -1,5 +1,4 @@
-# bendary PHARMACY 
-el-bendary-pharmacy/
+# el-bendary-pharmacy/
 ├── public/
 │   ├── logo.png
 │   ├── categories/
